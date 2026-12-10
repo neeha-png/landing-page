@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+article {
+  padding: 16px;
+  background-color: lightblue;
+}
+@media (min-width: 600px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
